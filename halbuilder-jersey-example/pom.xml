@@ -12,6 +12,13 @@
     <artifactId>halbuilder-jersey</artifactId>
     <version>4.0.1-SNAPSHOT</version>
     <name>halbuilder-jersey</name>
+
+    <scm>
+        <connection>scm:git:git@github.com:HalBuilder/halbuilder-examples.git</connection>
+        <developerConnection>scm:git:git@github.com:HalBuilder/halbuilder-examples.git</developerConnection>
+        <url>http://www.gotohal.net</url>
+    </scm>
+
     <properties>
         <jersey.version>2.11</jersey.version>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>

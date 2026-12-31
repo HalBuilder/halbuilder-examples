@@ -14,7 +14,7 @@
     <scm>
         <connection>scm:git:git@github.com:HalBuilder/halbuilder-examples.git</connection>
         <developerConnection>scm:git:git@github.com:HalBuilder/halbuilder-examples.git</developerConnection>
-        <url>http://gotohal.net</url>
+        <url>http://www.gotohal.net</url>
     </scm>
 
     <developers>
